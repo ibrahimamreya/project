@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-STUDENT_USER="student"
+STUDENT_USER="exam"
 EXAM_DIR="/home/${STUDENT_USER}/exam_files"
 
 if [[ "$EUID" -ne 0 ]]; then
